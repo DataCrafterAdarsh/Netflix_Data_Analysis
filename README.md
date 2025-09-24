@@ -1,7 +1,3 @@
-import pypandoc
-
-# Text content for the README
-text = """
 #  Netflix Movies Dataset Analysis
 
 ## Overview  
@@ -45,8 +41,4 @@ This project analyzes the Netflix movies dataset to explore genres, popularity, 
 - The year 2020 shows a production peak, making it a significant year in Netflix movie releases.  
 """
 
-# Export to README.md
-output_path = "/mnt/data/README.md"
-pypandoc.convert_text(text, 'md', format='md', outputfile=output_path, extra_args=['--standalone'])
 
-output_path
